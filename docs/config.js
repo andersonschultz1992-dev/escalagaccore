@@ -1,2 +1,2 @@
 // Public browser configuration only. NEVER use service_role or secret keys.
-window.CORE_CONFIG = { supabaseUrl: '', supabaseKey: '', allowDemo: true };
+window.CORE_CONFIG = { supabaseUrl: 'https://rzblvukqipganfzeldmp.supabase.co', supabaseKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJ6Ymx2dWtxaXBnYW5memVsZG1wIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY4NjAyNTIsImV4cCI6MjExMjQzNjI1Mn0.XfST6YZ5-Qd2imNYLu5v3TdH3nKE1sBOreApfaP_n88', allowDemo: false };
